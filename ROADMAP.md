@@ -16,10 +16,10 @@ Build practical Windows skills in a deliberate order: understand the environment
 | Lesson | Focus | Status |
 |---|---|---|
 | 01A | Desktop orientation and safe inspection | Available |
-| 01B | Files, folders, storage, and File Explorer | Planned |
-| 01C | Settings, accounts, updates, and notifications | Planned |
-| 01D | Task Manager, startup apps, and reliability | Planned |
-| 01E | Network and connectivity basics | Planned |
+| 01B | Files, folders, storage, and File Explorer | Available |
+| 01C | Settings, accounts, updates, and notifications | Available |
+| 01D | Task Manager, startup apps, and reliability | Available |
+| 01E | Network and connectivity basics | Available |
 
 **Stage checkpoint:** Navigate Windows confidently, locate system information, and inspect running processes and services without changing them.
 
@@ -27,11 +27,11 @@ Build practical Windows skills in a deliberate order: understand the environment
 
 | Lesson | Focus | Status |
 |---|---|---|
-| 02A | PowerShell navigation and command discovery | Planned |
-| 02B | Files, folders, and content commands | Planned |
-| 02C | Processes, services, and system information | Planned |
-| 02D | Pipelines, filtering, formatting, and output | Planned |
-| 02E | Safe scripts, variables, and reusable functions | Planned |
+| 02A | PowerShell navigation and command discovery | Available |
+| 02B | Files, folders, and content commands | Available |
+| 02C | Processes, services, and system information | Available |
+| 02D | Pipelines, filtering, formatting, and output | Available |
+| 02E | Safe scripts, variables, and reusable functions | Available |
 
 **Stage checkpoint:** Read and adapt small PowerShell commands, explain their effects, and avoid destructive changes without verification.
 
@@ -39,10 +39,10 @@ Build practical Windows skills in a deliberate order: understand the environment
 
 | Lesson | Focus | Status |
 |---|---|---|
-| 03A | Backups and restore planning | Planned |
-| 03B | Windows Update and driver hygiene | Planned |
-| 03C | Recovery options and rescue media | Planned |
-| 03D | Structured troubleshooting and evidence collection | Planned |
+| 03A | Backups and restore planning | Available |
+| 03B | Windows Update and driver hygiene | Available |
+| 03C | Recovery options and rescue media | Available |
+| 03D | Structured troubleshooting and evidence collection | Available |
 
 **Stage checkpoint:** Create a backup plan, verify a restore path, and troubleshoot from evidence rather than guesswork.
 
@@ -50,10 +50,10 @@ Build practical Windows skills in a deliberate order: understand the environment
 
 | Lesson | Focus | Status |
 |---|---|---|
-| 04A | Accounts, authentication, and least privilege | Planned |
-| 04B | Microsoft Defender and firewall fundamentals | Planned |
-| 04C | Permissions, encryption, and safe sharing | Planned |
-| 04D | Privacy settings and data minimization | Planned |
+| 04A | Accounts, authentication, and least privilege | Available |
+| 04B | Microsoft Defender and firewall fundamentals | Available |
+| 04C | Permissions, encryption, and safe sharing | Available |
+| 04D | Privacy settings and data minimization | Available |
 
 **Stage checkpoint:** Explain the main Windows security controls and make reversible, policy-compliant improvements.
 
@@ -61,22 +61,15 @@ Build practical Windows skills in a deliberate order: understand the environment
 
 | Lesson | Focus | Status |
 |---|---|---|
-| 05A | Scheduled tasks and repeatable maintenance | Planned |
-| 05B | Pop!_OS host-side preparation and file transfer | Planned |
-| 05C | Documentation, verification, and safe remote support | Planned |
+| 05A | Scheduled tasks and repeatable maintenance | Available |
+| 05B | Pop!_OS host-side preparation and file transfer | Available |
+| 05C | Documentation, verification, and safe remote support | Available |
 
 **Stage checkpoint:** Automate a low-risk recurring task and document how to verify, pause, and reverse it.
 
 ## Capstone
 
-Build a personal Windows operations runbook containing:
-
-- A system inventory
-- A backup and recovery procedure
-- A maintenance checklist
-- A security baseline
-- A small, documented PowerShell automation
-- A troubleshooting log with evidence and outcomes
+Build a personal Windows operations runbook containing a system inventory, backup and recovery procedure, maintenance checklist, security baseline, small PowerShell automation, and troubleshooting log.
 
 ## Completion standard
 
