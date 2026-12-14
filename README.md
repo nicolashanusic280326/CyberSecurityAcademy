@@ -32,7 +32,7 @@ This repository is designed for structured, hands-on learning rather than quick 
 | 4 | Security and privacy | 04A–04D |
 | 5 | Automation and host integration | 05A–05C |
 
-The repository contains **21 lessons** and **20 lesson quizzes**. The quiz collection covers Lessons 01B–05C.
+The repository contains **21 lessons** and **21 lesson quizzes**. The quiz collection covers Lessons 01A–05C.
 
 ## Repository contents
 
@@ -72,7 +72,7 @@ The repository contains **21 lessons** and **20 lesson quizzes**. The quiz colle
 │   └── 01A through 05C
 ├── Quizzes/
 │   ├── README.md
-│   └── 01B through 05C quizzes
+│   └── 01A through 05C quizzes
 └── Templates/
     ├── LAB-TEMPLATE.md
     └── LESSON-TEMPLATE.md

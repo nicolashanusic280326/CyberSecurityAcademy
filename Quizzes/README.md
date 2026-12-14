@@ -4,6 +4,7 @@ Each quiz contains five questions and an answer key. Complete the quiz without o
 
 ## Available quizzes
 
+- [01A — Windows Desktop Orientation](01A-Windows-Desktop-Orientation-Quiz.md)
 - [01B — Files, Folders, and Storage](01B-Files-Folders-and-Storage-Quiz.md)
 - [01C — Settings, Accounts, and Updates](01C-Settings-Accounts-and-Updates-Quiz.md)
 - [01D — Task Manager, Startup, and Reliability](01D-Task-Manager-and-Startup-Quiz.md)
