@@ -1,0 +1,48 @@
+:root {
+  --sidebar: 230px;
+}
+
+.main {
+  margin-left: 0;
+}
+
+.content {
+  width: min(980px, calc(100vw - 508px));
+}
+
+@media (max-width: 1200px) {
+  .sidebar {
+    transform: translateX(-102%);
+    transition: transform .22s ease;
+  }
+
+  body.nav-open .sidebar {
+    transform: translateX(0);
+  }
+
+  body.nav-open .overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 15;
+    background: rgba(0, 0, 0, .55);
+    border: 0;
+  }
+
+  .main {
+    margin-left: 0;
+  }
+
+  .menu-button {
+    display: inline-block;
+  }
+
+  .topbar {
+    padding: 10px 16px;
+  }
+
+  .content {
+    width: min(100% - 28px, 980px);
+    padding-top: 24px;
+  }
+}
