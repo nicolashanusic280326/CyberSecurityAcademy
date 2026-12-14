@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="A local learning site for the Windows Power User Academy.">
+  <title>Windows Power User Academy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">WPA</span>
+        <span>
+          <strong>Windows Power User</strong>
+          <small>Academy</small>
+        </span>
+      </a>
+
+      <div class="progress-card">
+        <div class="progress-copy">
+          <span>Lesson progress</span>
+          <strong id="progressLabel">0 / 21</strong>
+        </div>
+        <div class="progress-track"><span id="progressFill"></span></div>
+      </div>
+
+      <nav class="nav" id="nav" aria-label="Course navigation"></nav>
+      <p class="sidebar-note">MIT licensed · Local learning edition</p>
+    </aside>
+
+    <button class="overlay" id="overlay" aria-label="Close navigation"></button>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb" id="breadcrumb">Home</div>
+        <a class="github-link" id="githubLink" href="https://github.com/nicolashanusic280326/CyberSecurityAcademy" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </header>
+      <article class="content" id="content" aria-live="polite"></article>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

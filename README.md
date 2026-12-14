@@ -4,6 +4,33 @@ A practical, safety-first curriculum for becoming confident with Windows. The co
 
 This repository is designed for structured, hands-on learning rather than quick tips. Each lesson combines concepts, guided inspection, safety boundaries, verification, and review questions.
 
+## Run the local website
+
+The repository includes a local learning site with three main sections:
+
+1. **Learn** — all 21 lessons.
+2. **Quizzes** — the quiz questions without the answer keys.
+3. **Quiz Answers** — the separate answer keys.
+
+### Windows
+
+1. Download the repository as a ZIP file.
+2. Extract the ZIP file.
+3. Double-click **`START-WINDOWS.bat`**.
+4. The site starts locally and opens in your default browser at `http://127.0.0.1:8000/site/`.
+
+Python 3 is required. If it is not installed, the launcher displays a message with the download link.
+
+### Pop!_OS or Linux
+
+From the extracted repository folder, run:
+
+```bash
+bash START-LINUX.sh
+```
+
+Press `Ctrl+C` in the terminal to stop the local server.
+
 ## What you will learn
 
 - Navigate and inspect Windows without making unnecessary changes
@@ -15,11 +42,11 @@ This repository is designed for structured, hands-on learning rather than quick 
 
 ## Start here
 
-1. Open [`ROADMAP.md`](ROADMAP.md) to see the full learning path.
-2. Begin with [Lesson 01A](Lessons/01A-Windows-Desktop-Orientation.md).
+1. Run the local website using the instructions above.
+2. Open **Learn** and begin with Lesson 01A.
 3. Complete each guided exercise on a system you own or are authorized to administer.
 4. Add the commands you use to [`Command-Index/CUMULATIVE-COMMANDS.md`](Command-Index/CUMULATIVE-COMMANDS.md).
-5. Use the matching quiz in [`Quizzes/`](Quizzes/README.md) to review the lesson.
+5. Use **Quizzes** to review each lesson, then check **Quiz Answers**.
 6. Continue only after you can meet the lesson's completion standard.
 
 ## Curriculum
@@ -38,6 +65,7 @@ The repository contains **21 lessons** and **21 lesson quizzes**. The quiz colle
 
 - [`Lessons/`](Lessons/) contains the complete lesson sequence.
 - [`Quizzes/`](Quizzes/README.md) contains quizzes and answer keys.
+- [`site/`](site/README.md) contains the local learning website.
 - [`Command-Index/CUMULATIVE-COMMANDS.md`](Command-Index/CUMULATIVE-COMMANDS.md) records commands, their purpose, and whether they change the system.
 - [`Templates/`](Templates/) contains reusable lesson and lab formats.
 - [`ROADMAP.md`](ROADMAP.md) explains the stage order, checkpoints, and capstone.
@@ -66,6 +94,8 @@ The repository contains **21 lessons** and **21 lesson quizzes**. The quiz colle
 .
 ├── README.md
 ├── ROADMAP.md
+├── START-WINDOWS.bat
+├── START-LINUX.sh
 ├── Command-Index/
 │   └── CUMULATIVE-COMMANDS.md
 ├── Lessons/
@@ -73,6 +103,12 @@ The repository contains **21 lessons** and **21 lesson quizzes**. The quiz colle
 ├── Quizzes/
 │   ├── README.md
 │   └── 01A through 05C quizzes
+├── site/
+│   ├── README.md
+│   ├── index.html
+│   ├── styles.css
+│   ├── app.js
+│   └── serve.py
 └── Templates/
     ├── LAB-TEMPLATE.md
     └── LESSON-TEMPLATE.md
