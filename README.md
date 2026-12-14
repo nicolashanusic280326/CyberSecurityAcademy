@@ -31,6 +31,14 @@ bash START-LINUX.sh
 
 Press `Ctrl+C` in the terminal to stop the local server.
 
+If port `8000` is already in use, start the site on port `8080` instead:
+
+```bash
+PORT=8080 bash START-LINUX.sh
+```
+
+Then open `http://127.0.0.1:8080/site/`.
+
 ## What you will learn
 
 - Navigate and inspect Windows without making unnecessary changes
@@ -107,6 +115,7 @@ The repository contains **21 lessons** and **21 lesson quizzes**. The quiz colle
 │   ├── README.md
 │   ├── index.html
 │   ├── styles.css
+│   ├── center-layout.css
 │   ├── app.js
 │   └── serve.py
 └── Templates/
