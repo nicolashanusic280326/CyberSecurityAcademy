@@ -1,14 +1,46 @@
 # Windows Power User Academy
 
-A practical, safety-first learning path for becoming a confident Windows power user. Host-side preparation and recovery tasks are performed in Pop!_OS Terminal; Windows exercises use Windows PowerShell.
+A practical, safety-first curriculum for becoming confident with Windows. The course uses **Windows PowerShell** for Windows exercises and **Pop!_OS Terminal** only for host-side tasks.
 
-Start with [`ROADMAP.md`](ROADMAP.md) and [Lesson 01A](Lessons/01A-Windows-Desktop-Orientation.md).
+This repository is designed for structured, hands-on learning rather than quick tips. Each lesson combines concepts, guided inspection, safety boundaries, verification, and review questions.
 
-## Curriculum contents
+## What you will learn
 
-- Twenty lessons across five stages: Windows foundations, PowerShell, maintenance and recovery, security and privacy, and automation
-- A cumulative command index
-- Reusable lesson and lab templates
+- Navigate and inspect Windows without making unnecessary changes
+- Use PowerShell to discover commands and collect system information
+- Work safely with files, processes, services, and network information
+- Plan backups, updates, recovery, and troubleshooting
+- Apply account, security, privacy, and permission fundamentals
+- Automate low-risk tasks and document the result
+
+## Start here
+
+1. Open [`ROADMAP.md`](ROADMAP.md) to see the full learning path.
+2. Begin with [Lesson 01A](Lessons/01A-Windows-Desktop-Orientation.md).
+3. Complete each guided exercise on a system you own or are authorized to administer.
+4. Add the commands you use to [`Command-Index/CUMULATIVE-COMMANDS.md`](Command-Index/CUMULATIVE-COMMANDS.md).
+5. Use the matching quiz in [`Quizzes/`](Quizzes/README.md) to review the lesson.
+6. Continue only after you can meet the lesson's completion standard.
+
+## Curriculum
+
+| Stage | Focus | Lessons |
+|---|---|---|
+| 1 | Windows foundations | 01A–01E |
+| 2 | PowerShell fundamentals | 02A–02E |
+| 3 | Maintenance and recovery | 03A–03D |
+| 4 | Security and privacy | 04A–04D |
+| 5 | Automation and host integration | 05A–05C |
+
+The repository contains **21 lessons** and **20 lesson quizzes**. The quiz collection covers Lessons 01B–05C.
+
+## Repository contents
+
+- [`Lessons/`](Lessons/) contains the complete lesson sequence.
+- [`Quizzes/`](Quizzes/README.md) contains quizzes and answer keys.
+- [`Command-Index/CUMULATIVE-COMMANDS.md`](Command-Index/CUMULATIVE-COMMANDS.md) records commands, their purpose, and whether they change the system.
+- [`Templates/`](Templates/) contains reusable lesson and lab formats.
+- [`ROADMAP.md`](ROADMAP.md) explains the stage order, checkpoints, and capstone.
 
 ## Learning rules
 
@@ -18,17 +50,17 @@ Start with [`ROADMAP.md`](ROADMAP.md) and [Lesson 01A](Lessons/01A-Windows-Deskt
 4. Avoid activation bypasses and unofficial keys.
 5. Inspect before changing; back up before risky changes.
 6. Never disable security, updates, or recovery blindly.
-7. Add each lesson's commands to [`Command-Index/CUMULATIVE-COMMANDS.md`](Command-Index/CUMULATIVE-COMMANDS.md).
+7. Record each lesson's commands in the cumulative command index.
 
-## Suggested workflow
+## Recommended study routine
 
-1. Read the roadmap and choose the next incomplete lesson.
-2. Review the lesson's safety notes and prerequisites.
-3. Complete the guided exercises on a system you own or are authorized to administer.
-4. Record commands and observations in the command index.
-5. Review the checkpoint before moving on.
+- Read the lesson and its safety notes before running anything.
+- Perform the exercises on a virtual machine when possible.
+- Record what you expected, what happened, and how you verified it.
+- Take the quiz without consulting the lesson first.
+- Review missed concepts before moving to the next lesson.
 
-## Repository map
+## Repository layout
 
 ```text
 .
@@ -37,27 +69,10 @@ Start with [`ROADMAP.md`](ROADMAP.md) and [Lesson 01A](Lessons/01A-Windows-Deskt
 ├── Command-Index/
 │   └── CUMULATIVE-COMMANDS.md
 ├── Lessons/
-│   ├── 01A-Windows-Desktop-Orientation.md
-│   ├── 01B-Files-Folders-and-Storage.md
-│   ├── 01C-Settings-Accounts-and-Updates.md
-│   ├── 01D-Task-Manager-and-Startup.md
-│   ├── 01E-Network-and-Connectivity-Basics.md
-│   ├── 02A-PowerShell-Navigation-and-Discovery.md
-│   ├── 02B-Files-and-Content-in-PowerShell.md
-│   ├── 02C-Processes-Services-and-System-Information.md
-│   ├── 02D-Pipelines-and-Output.md
-│   ├── 02E-Safe-Scripts-and-Functions.md
-│   ├── 03A-Backups-and-Restore-Planning.md
-│   ├── 03B-Windows-Update-and-Driver-Hygiene.md
-│   ├── 03C-Recovery-Options-and-Rescue-Media.md
-│   ├── 03D-Structured-Troubleshooting.md
-│   ├── 04A-Accounts-Authentication-and-Least-Privilege.md
-│   ├── 04B-Defender-and-Firewall-Fundamentals.md
-│   ├── 04C-Permissions-Encryption-and-Sharing.md
-│   ├── 04D-Privacy-and-Data-Minimization.md
-│   ├── 05A-Scheduled-Tasks-and-Maintenance.md
-│   ├── 05B-PopOS-Host-Side-Preparation.md
-│   └── 05C-Documentation-and-Safe-Remote-Support.md
+│   └── 01A through 05C
+├── Quizzes/
+│   ├── README.md
+│   └── 01B through 05C quizzes
 └── Templates/
     ├── LAB-TEMPLATE.md
     └── LESSON-TEMPLATE.md
@@ -65,4 +80,6 @@ Start with [`ROADMAP.md`](ROADMAP.md) and [Lesson 01A](Lessons/01A-Windows-Deskt
 
 ## Safety and scope
 
-These materials are for systems you own or are explicitly authorized to administer. Prefer a virtual machine for experiments. Do not use the material to bypass licensing, access controls, or organizational policy.
+These materials are for systems you own or are explicitly authorized to administer. Prefer a virtual machine for experiments. Do not use the material to bypass licensing, access controls, security controls, or organizational policy.
+
+Never commit passwords, recovery keys, access tokens, personal screenshots, or other sensitive information to this repository.
