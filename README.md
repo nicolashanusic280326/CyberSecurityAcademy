@@ -4,6 +4,17 @@ A practical, safety-first curriculum for becoming confident with Windows. The co
 
 This repository is designed for structured, hands-on learning rather than quick tips. Each lesson combines concepts, guided inspection, safety boundaries, verification, and review questions.
 
+## Platform requirements
+
+The local learning website runs on Windows, macOS, and Linux with Python 3.
+
+The course exercises themselves require Windows. If you use macOS or Linux, you need one of the following for the hands-on practice:
+
+- A Windows virtual machine with a properly licensed Windows installation
+- A second Windows device that you own or are authorized to administer
+
+The website can be read on any supported operating system, but the practical Windows exercises should be completed on Windows.
+
 ## Run the local website
 
 The repository includes a local learning site with three main sections:
@@ -18,6 +29,22 @@ The repository includes a local learning site with three main sections:
 2. Extract the ZIP file.
 3. Double-click **`START-WINDOWS.bat`**.
 4. The site starts locally and opens in your default browser at `http://127.0.0.1:8000/site/`.
+
+Python 3 is required. If it is not installed, the launcher displays a message with the download link.
+
+### macOS
+
+1. Download the repository as a ZIP file.
+2. Extract the ZIP file.
+3. Double-click **`START-MAC.command`**.
+4. The site starts locally and opens in your default browser at `http://127.0.0.1:8000/site/`.
+
+If macOS blocks the file, right-click it and choose **Open**. You can also run it from Terminal:
+
+```bash
+chmod +x START-MAC.command
+./START-MAC.command
+```
 
 Python 3 is required. If it is not installed, the launcher displays a message with the download link.
 
@@ -39,6 +66,12 @@ PORT=8080 bash START-LINUX.sh
 
 Then open `http://127.0.0.1:8080/site/`.
 
+On macOS, the alternate-port command is:
+
+```bash
+PORT=8080 ./START-MAC.command
+```
+
 ## What you will learn
 
 - Navigate and inspect Windows without making unnecessary changes
@@ -52,10 +85,11 @@ Then open `http://127.0.0.1:8080/site/`.
 
 1. Run the local website using the instructions above.
 2. Open **Learn** and begin with Lesson 01A.
-3. Complete each guided exercise on a system you own or are authorized to administer.
-4. Add the commands you use to [`Command-Index/CUMULATIVE-COMMANDS.md`](Command-Index/CUMULATIVE-COMMANDS.md).
-5. Use **Quizzes** to review each lesson, then check **Quiz Answers**.
-6. Continue only after you can meet the lesson's completion standard.
+3. Use a Windows virtual machine or second Windows device for the practical exercises if your main computer runs macOS or Linux.
+4. Complete each guided exercise on a system you own or are authorized to administer.
+5. Add the commands you use to [`Command-Index/CUMULATIVE-COMMANDS.md`](Command-Index/CUMULATIVE-COMMANDS.md).
+6. Use **Quizzes** to review each lesson, then check **Quiz Answers**.
+7. Continue only after you can meet the lesson's completion standard.
 
 ## Curriculum
 
@@ -91,7 +125,7 @@ The repository contains **21 lessons** and **21 lesson quizzes**. The quiz colle
 ## Recommended study routine
 
 - Read the lesson and its safety notes before running anything.
-- Perform the exercises on a virtual machine when possible.
+- Perform the exercises on a Windows virtual machine or authorized Windows device.
 - Record what you expected, what happened, and how you verified it.
 - Take the quiz without consulting the lesson first.
 - Review missed concepts before moving to the next lesson.
@@ -103,6 +137,7 @@ The repository contains **21 lessons** and **21 lesson quizzes**. The quiz colle
 ├── README.md
 ├── ROADMAP.md
 ├── START-WINDOWS.bat
+├── START-MAC.command
 ├── START-LINUX.sh
 ├── Command-Index/
 │   └── CUMULATIVE-COMMANDS.md

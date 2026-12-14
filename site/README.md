@@ -6,6 +6,10 @@ This folder contains the local website for the Windows Power User Academy. The m
 2. **Quizzes** — the quiz questions without the answer keys
 3. **Quiz Answers** — the separate answer keys
 
+## Platform note
+
+The website runs on Windows, macOS, and Linux with Python 3. The course exercises require Windows, so macOS and Linux users need a Windows virtual machine or a second Windows device for hands-on practice.
+
 ## Run the site
 
 ### Windows
@@ -13,6 +17,20 @@ This folder contains the local website for the Windows Power User Academy. The m
 1. Download the repository as a ZIP and extract it.
 2. Double-click `START-WINDOWS.bat` in the repository root.
 3. The site opens at `http://127.0.0.1:8000/site/`.
+
+### macOS
+
+1. Download the repository as a ZIP and extract it.
+2. Double-click `START-MAC.command` in the repository root.
+3. If macOS blocks it, right-click it and choose **Open**.
+4. The site opens at `http://127.0.0.1:8000/site/`.
+
+Or run it from Terminal:
+
+```bash
+chmod +x START-MAC.command
+./START-MAC.command
+```
 
 ### Pop!_OS or Linux
 
